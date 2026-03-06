@@ -37,6 +37,15 @@ body {
   padding: 50px 20px;
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
+.hero .image-container {
+  max-width: 500px;
+  margin: 20px auto;
+}
+.hero img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
 .projects {
   padding: 40px 20px;
   background-color: #fe7bdd;
