@@ -1,0 +1,67 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  text-align: center;
+}
+
+.navbar {
+  background-color: #6dc2e9;
+  overflow: hidden;
+  color: white;
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5px;
+}
+.navbar img {
+  height: 40px;
+  margin-right: 5px;
+  border-radius: 20px;
+}
+.navbar ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+.navbar ul li {
+  display: inline;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 0px 15px;
+}
+.hero {
+  background-color: #d78fdc;
+  padding: 50px 20px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.projects {
+  padding: 40px 20px;
+  background-color: #fe7bdd;
+}
+.projectcontainer {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.project {
+  background-color: #8dcef5;
+  padding: 15px;
+  border: 1px solid #500e68;
+  width: 300px;
+  box-shadow: #661e6b 5px 5px 10px;
+}
+.project img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+footer {
+  background-color: #041470;
+  color: white;
+  padding: 15px;
+  font-size: 14px;
+}
