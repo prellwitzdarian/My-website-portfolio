@@ -32,6 +32,9 @@ body {
   text-decoration: none;
   padding: 0px 15px;
 }
+.navbar a:hover {
+  cursor: pointer;
+}
 .hero {
   background-color: #d78fdc;
   padding: 50px 20px;
